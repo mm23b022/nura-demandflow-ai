@@ -1,0 +1,63 @@
+{
+  "artifact_type": "nura_energy_model",
+  "trained_at": "2026-12-14T18:44:49",
+  "dataset_version": "synthetic-v1.0",
+  "feature_columns": [
+    "distance_km",
+    "avg_speed_kmph",
+    "congestion_index",
+    "load_kg",
+    "passengers",
+    "start_soc_pct",
+    "soh",
+    "battery_capacity_kwh",
+    "ambient_temp_c",
+    "rain_mm",
+    "is_customer_trip",
+    "vehicle_hist_wh_per_km",
+    "vehicle_hist_legs"
+  ],
+  "model_name": "XGBoost",
+  "metrics": {
+    "selected_model": "XGBoost",
+    "validation": {
+      "Physics formula": {
+        "MAE": 0.0139,
+        "RMSE": 0.0248,
+        "WAPE_pct": 6.11,
+        "Bias_pct": 0.01
+      },
+      "Linear Regression": {
+        "MAE": 0.0157,
+        "RMSE": 0.0262,
+        "WAPE_pct": 6.93,
+        "Bias_pct": 0.04
+      },
+      "Random Forest": {
+        "MAE": 0.0119,
+        "RMSE": 0.0219,
+        "WAPE_pct": 5.25,
+        "Bias_pct": 0.04
+      },
+      "XGBoost": {
+        "MAE": 0.0117,
+        "RMSE": 0.0221,
+        "WAPE_pct": 5.17,
+        "Bias_pct": -0.14
+      }
+    },
+    "test": {
+      "MAE": 0.0121,
+      "RMSE": 0.025,
+      "WAPE_pct": 5.26,
+      "Bias_pct": -0.04
+    },
+    "test_baseline": {
+      "MAE": 0.0141,
+      "RMSE": 0.0248,
+      "WAPE_pct": 6.14,
+      "Bias_pct": 0.07
+    }
+  },
+  "notes": "trained in notebooks/03_energy_prediction.ipynb"
+}

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+# Environment
+.env
+.vercel/
+# Frontend
+web/node_modules/
+web/dist/
+# Route cache (rebuilt automatically)
+data/processed/route_cache.json
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

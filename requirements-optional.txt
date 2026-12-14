@@ -1,0 +1,11 @@
+# Optional extras - NOT needed by the current code.
+#
+# Browser end-to-end tests (tests/e2e):  pip install -r requirements-optional.txt && playwright install chromium
+playwright==1.63.0
+#
+# If you later move storage from CSV files to PostgreSQL:
+sqlalchemy==2.1.10
+psycopg[binary]==3.3.10
+#
+# If you need GeoDataFrames for extra geospatial analysis (the project only needs shapely + h3):
+# geopandas==1.1.1

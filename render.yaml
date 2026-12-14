@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: nura-demandflow-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile.server
+    healthCheckPath: /api/health
+    envVars:
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: NURA_LIVE_AUTOSTART
+        value: "true"
+      - key: ROUTING_ENABLED
+        value: "true"

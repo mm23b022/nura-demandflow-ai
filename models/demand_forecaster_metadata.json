@@ -1,0 +1,188 @@
+{
+  "artifact_type": "nura_demand_forecaster",
+  "trained_at": "2026-12-14T18:44:07",
+  "dataset_version": "synthetic-v1.0",
+  "feature_columns": [
+    "zone_code",
+    "hour",
+    "slot_sin",
+    "slot_cos",
+    "day_of_week",
+    "is_weekend",
+    "lag_15",
+    "lag_30",
+    "lag_60",
+    "lag_prev_15",
+    "trend_30",
+    "rolling_mean_4h",
+    "same_slot_yesterday",
+    "same_slot_last_week",
+    "next_60_yesterday",
+    "next_60_last_week",
+    "city_lag_60",
+    "hist_mean_15",
+    "rain_mm_now",
+    "rain_mm_prev_hour",
+    "temperature_c",
+    "event_multiplier"
+  ],
+  "horizons": [
+    15,
+    30,
+    60
+  ],
+  "zone_ids": [
+    "Z01",
+    "Z02",
+    "Z03",
+    "Z04",
+    "Z05",
+    "Z06",
+    "Z07",
+    "Z08",
+    "Z09",
+    "Z10",
+    "Z11",
+    "Z12",
+    "Z13",
+    "Z14",
+    "Z15",
+    "Z16",
+    "Z17",
+    "Z18"
+  ],
+  "notes": "trained in notebooks/02_demand_forecasting.ipynb",
+  "model_names": {
+    "15": "Linear Regression",
+    "30": "LightGBM",
+    "60": "XGBoost"
+  },
+  "metrics": {
+    "15": {
+      "selected_model": "Linear Regression",
+      "validation": {
+        "Historical average": {
+          "WAPE_pct": 79.63,
+          "MAE": 0.6778,
+          "RMSE": 0.9841
+        },
+        "Linear Regression": {
+          "WAPE_pct": 79.18,
+          "MAE": 0.6739,
+          "RMSE": 0.9799
+        },
+        "Random Forest": {
+          "WAPE_pct": 79.61,
+          "MAE": 0.6776,
+          "RMSE": 0.9837
+        },
+        "XGBoost": {
+          "WAPE_pct": 79.51,
+          "MAE": 0.6767,
+          "RMSE": 0.9839
+        },
+        "LightGBM": {
+          "WAPE_pct": 79.34,
+          "MAE": 0.6752,
+          "RMSE": 0.9823
+        }
+      },
+      "test": {
+        "MAE": 0.6621,
+        "RMSE": 0.9568,
+        "WAPE_pct": 80.14,
+        "Bias_pct": -1.8
+      },
+      "test_baseline": {
+        "MAE": 0.6703,
+        "RMSE": 0.9699,
+        "WAPE_pct": 81.13,
+        "Bias_pct": -2.57
+      }
+    },
+    "30": {
+      "selected_model": "LightGBM",
+      "validation": {
+        "Historical average": {
+          "WAPE_pct": 59.64,
+          "MAE": 1.0153,
+          "RMSE": 1.4777
+        },
+        "Linear Regression": {
+          "WAPE_pct": 58.18,
+          "MAE": 0.9905,
+          "RMSE": 1.4342
+        },
+        "Random Forest": {
+          "WAPE_pct": 58.2,
+          "MAE": 0.9907,
+          "RMSE": 1.4358
+        },
+        "XGBoost": {
+          "WAPE_pct": 57.91,
+          "MAE": 0.9858,
+          "RMSE": 1.4304
+        },
+        "LightGBM": {
+          "WAPE_pct": 57.91,
+          "MAE": 0.9859,
+          "RMSE": 1.4306
+        }
+      },
+      "test": {
+        "MAE": 0.9663,
+        "RMSE": 1.382,
+        "WAPE_pct": 58.47,
+        "Bias_pct": -1.23
+      },
+      "test_baseline": {
+        "MAE": 1.0093,
+        "RMSE": 1.4544,
+        "WAPE_pct": 61.06,
+        "Bias_pct": -2.59
+      }
+    },
+    "60": {
+      "selected_model": "XGBoost",
+      "validation": {
+        "Historical average": {
+          "WAPE_pct": 46.83,
+          "MAE": 1.5947,
+          "RMSE": 2.303
+        },
+        "Linear Regression": {
+          "WAPE_pct": 44.9,
+          "MAE": 1.5288,
+          "RMSE": 2.183
+        },
+        "Random Forest": {
+          "WAPE_pct": 43.92,
+          "MAE": 1.4954,
+          "RMSE": 2.1556
+        },
+        "XGBoost": {
+          "WAPE_pct": 43.51,
+          "MAE": 1.4817,
+          "RMSE": 2.1334
+        },
+        "LightGBM": {
+          "WAPE_pct": 43.55,
+          "MAE": 1.4827,
+          "RMSE": 2.1348
+        }
+      },
+      "test": {
+        "MAE": 1.4604,
+        "RMSE": 2.0576,
+        "WAPE_pct": 44.16,
+        "Bias_pct": -0.99
+      },
+      "test_baseline": {
+        "MAE": 1.5994,
+        "RMSE": 2.2887,
+        "WAPE_pct": 48.36,
+        "Bias_pct": -2.64
+      }
+    }
+  }
+}

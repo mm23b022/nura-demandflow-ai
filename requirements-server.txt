@@ -1,0 +1,15 @@
+# Runtime dependencies for the FastAPI + ML + simulation backend (excludes Jupyter/plotting/test deps).
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+joblib==1.6.0
+shapely==2.2.0
+h3==4.5.1
+ortools==9.15.6755
+requests==2.34.2
+fastapi==0.168.0
+uvicorn[standard]==0.54.0
+pydantic==2.13.5

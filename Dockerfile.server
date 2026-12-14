@@ -1,0 +1,16 @@
+# Backend-only container for persistent API hosting (Render, Railway, Cloud Run, etc.).
+FROM python:3.13-slim
+WORKDIR /app
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*
+COPY requirements-server.txt .
+RUN pip install --no-cache-dir -r requirements-server.txt
+COPY src/ ./src/
+COPY server/ ./server/
+COPY models/ ./models/
+COPY data/ ./data/
+COPY reports/ ./reports/
+COPY generate_synthetic_data.py DATA_DICTIONARY.md ./
+RUN test -f data/synthetic/bookings.csv || python generate_synthetic_data.py
+EXPOSE 8000
+CMD ["sh", "-c", "uvicorn server.main:app --host 0.0.0.0 --port ${PORT:-8000}"]

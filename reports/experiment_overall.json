@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-12-14T18:41:37",
+  "overall": {
+    "A_no_repositioning": {
+      "unserved": 406.444,
+      "avg_wait_min": 6.955,
+      "completion_rate_pct": 61.908,
+      "fleet_utilisation_pct": 35.337,
+      "avg_idle_min_per_driver_hour": 34.398,
+      "empty_km": 1734.228,
+      "reposition_km": 0.0,
+      "reposition_energy_kwh": 0.0,
+      "driver_earnings_per_hour_inr": 36.598,
+      "battery_reserve_violations": 0.278,
+      "unnecessary_moves": 0.0,
+      "repositioning_moves": 0.0
+    },
+    "B_reactive_heuristic": {
+      "unserved": 370.667,
+      "avg_wait_min": 6.933,
+      "completion_rate_pct": 64.095,
+      "fleet_utilisation_pct": 36.489,
+      "avg_idle_min_per_driver_hour": 27.168,
+      "empty_km": 3918.167,
+      "reposition_km": 2128.172,
+      "reposition_energy_kwh": 141.118,
+      "driver_earnings_per_hour_inr": 37.964,
+      "battery_reserve_violations": 0.889,
+      "unnecessary_moves": 171.667,
+      "repositioning_moves": 451.278
+    },
+    "C0_optimiser_no_forecast": {
+      "unserved": 376.111,
+      "avg_wait_min": 6.973,
+      "completion_rate_pct": 63.353,
+      "fleet_utilisation_pct": 36.061,
+      "avg_idle_min_per_driver_hour": 25.239,
+      "empty_km": 4610.094,
+      "reposition_km": 2769.889,
+      "reposition_energy_kwh": 182.508,
+      "driver_earnings_per_hour_inr": 37.343,
+      "battery_reserve_violations": 1.056,
+      "unnecessary_moves": 213.889,
+      "repositioning_moves": 627.0
+    },
+    "CH_optimiser_hist_avg_forecast": {
+      "unserved": 319.278,
+      "avg_wait_min": 6.684,
+      "completion_rate_pct": 67.924,
+      "fleet_utilisation_pct": 38.108,
+      "avg_idle_min_per_driver_hour": 29.667,
+      "empty_km": 2750.911,
+      "reposition_km": 1007.817,
+      "reposition_energy_kwh": 65.687,
+      "driver_earnings_per_hour_inr": 40.165,
+      "battery_reserve_violations": 0.333,
+      "unnecessary_moves": 99.667,
+      "repositioning_moves": 226.333
+    },
+    "C_demandflow_ai": {
+      "unserved": 324.444,
+      "avg_wait_min": 6.651,
+      "completion_rate_pct": 67.967,
+      "fleet_utilisation_pct": 38.071,
+      "avg_idle_min_per_driver_hour": 30.027,
+      "empty_km": 2594.239,
+      "reposition_km": 879.628,
+      "reposition_energy_kwh": 57.392,
+      "driver_earnings_per_hour_inr": 40.256,
+      "battery_reserve_violations": 0.333,
+      "unnecessary_moves": 88.556,
+      "repositioning_moves": 198.111
+    }
+  }
+}

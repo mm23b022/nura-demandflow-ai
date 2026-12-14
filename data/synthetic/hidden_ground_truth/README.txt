@@ -1,0 +1,1 @@
+expected_demand_lambda.npy: array [n_slots (15 min), n_zones] of the EXPECTED number of booking requests the generator used before random (Poisson) sampling. Evaluation/experiments only - never use it as a model input.
